@@ -231,7 +231,7 @@ Possible future improvements for this project:
 ![Climate Overview](images/climate_overview.png)
 
 ### Extreme Events Analysis
-![Extreme Events Analysis](images/extreme_events.png)
+![Extreme Events Analysis](images/extreme_events_analysis.png)
 
 ### Seasonality Analysis
 ![Seasonality Analysis](images/seasonality_analysis.png)
